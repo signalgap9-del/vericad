@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vericad"
+version = "0.1.0"
+description = "A verification oracle for CAD-generating agents: machine-checkable physical validity for RLVR and agent harnesses"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "build123d>=0.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/signalgap9-del/vericad"
